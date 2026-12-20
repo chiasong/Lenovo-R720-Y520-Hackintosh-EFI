@@ -1,0 +1,12 @@
+# macOS metadata
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Backup and debug files
+*.bak
+*.bak.plist
+opencore-*.txt
+EFI-Backup-*
+*.log
